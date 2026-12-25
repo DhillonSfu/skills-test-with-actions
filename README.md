@@ -1,3 +1,10 @@
+# Markdown checks with GitHub Actions
+
+The [CI workflow](.github/workflows/ci2.yml) checks Markdown with remark on pushes and pull requests to `main`. It uploads a JSON report named `remark-lint-report` for review in the Actions tab.
+
+<details>
+<summary>Original GitHub Skills exercise</summary>
+
 <header>
 
 <!--
@@ -73,3 +80,5 @@ Get help: [Post in our discussion board](https://github.com/orgs/skills/discussi
 &copy; 2023 GitHub &bull; [Code of Conduct](https://www.contributor-covenant.org/version/2/1/code_of_conduct/code_of_conduct.md) &bull; [MIT License](https://gh.io/mit)
 
 </footer>
+
+</details>
